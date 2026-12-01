@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description"
+        content="Marco Wright — cybersecurity student and digital creator. Selected technical and creative projects.">
+    <title>Blender 3D Modeling &amp; Animation | Marco Wright</title>
+    <link rel="icon" href="assets/logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="wrap"><a class="brand" href="index.html"><img src="assets/logo.png"
+                    alt="MW personal logo"><span>Marco Wright</span></a>
+            <div class="navlinks"><a href="index.html#projects">Projects</a><a href="index.html#about-detail">About
+                    Me</a></div>
+        </nav>
+    </header>
+    <main class="wrap">
+        <section class="projectintro"><a class="back" href="index.html#projects">← All projects</a>
+            <p class="eyebrow">PROJECT 03 / 3D DESIGN</p>
+            <h1>Blender 3D Modeling &amp; Animation<span class="accent">.</span></h1>
+            <h2>Interactive 3D Experience</h2>
+            <p class="lede">A 3D modeling project created in Blender for my digital media course. Explore the finished
+                model interactively by dragging to rotate and scrolling or pinching to zoom.</p>
+            <p class="tools">Blender · 3D Modeling</p>
+        </section>
+        <section class="projectbody">
+            <script type="module"
+                src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js"></script>
+            <div class="modelbox" id="modelbox"><model-viewer src="assets/model.glb" camera-controls
+                    touch-action="pan-y" alt="Interactive pink twisted torus created in Blender" shadow-intensity="1"
+                    poster="assets/blender.png" interaction-prompt="auto" autoplay></model-viewer></div>
+            <p class="tools">Drag to rotate · Scroll or pinch to zoom</p>
+            <script>document.querySelector('model-viewer').addEventListener('error', () => { document.getElementById('modelbox').innerHTML = '<img src="assets/blender.png" alt="Original model preview"><p>The interactive model could not load. Try refreshing the page.</p>'; });</script>
+            <p><a class="button" href="assets/original.blend" download>Download original Blender file ↓</a></p>
+            <p>See also <a href="animations.html">my earlier Blender animations</a>.</p>
+        </section>
+        <div class="next"><a href="fitfinder.html">Next project: Fit Finder Website →</a></div>
+    </main>
+    <footer class="wrap">Marco Wright <span>Technology · Development · Design</span><a href="index.html#projects">Back
+            to projects ↑</a></footer>
+</body>
+
+</html>
